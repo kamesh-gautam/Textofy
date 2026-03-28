@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Textofy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1 id="head">Textofy</h1>
+
+    <div id="first">
+        <div id="first1">
+            <textarea placeholder="Type your text here..."></textarea>
+        </div>
+
+        <div id="first2">
+            <div class="color-box">
+                <h2>Change background color</h2>
+
+                <div>
+                    <button onclick="changeBgColor('red')" class="color-btn" style="background-color: red;"></button>
+                    <button onclick="changeBgColor('blue')" class="color-btn" style="background-color: blue;"></button>
+                    <button onclick="changeBgColor('green')" class="color-btn" style="background-color: green;"></button>
+                    <button onclick="changeBgColor('purple')" class="color-btn" style="background-color: purple;"></button>
+                    <button onclick="changeBgColor('yellow')" class="color-btn" style="background-color: yellow;"></button>
+                </div>
+
+                <div>
+                    <button onclick="changeBgColor('rgb(65, 217, 62)')" class="color-btn" style="background-color: rgb(65, 217, 62);"></button>
+                    <button onclick="changeBgColor('rgb(221, 36, 172)')" class="color-btn" style="background-color: rgb(221, 36, 172);"></button>
+                    <button onclick="changeBgColor('rgb(213, 219, 39)')" class="color-btn" style="background-color: rgb(213, 219, 39);"></button>
+                    <button onclick="changeBgColor('rgb(30, 186, 238)')" class="color-btn" style="background-color: rgb(30, 186, 238);"></button>
+                    <button onclick="changeBgColor('rgb(193, 29, 133)')" class="color-btn" style="background-color: rgb(193, 29, 133);"></button>
+                </div>
+            </div>
+
+            <div class="color-box">
+                <h2>Change text color</h2>
+                <div>
+                    <button onclick="changeTextColor('red')" class="color-btn" style="background-color: red;"></button>
+                    <button onclick="changeTextColor('blue')" class="color-btn" style="background-color: blue;"></button>
+                    <button onclick="changeTextColor('green')" class="color-btn" style="background-color: green;"></button>
+                    <button onclick="changeTextColor('purple')" class="color-btn" style="background-color: purple;"></button>
+                    <button onclick="changeTextColor('yellow')" class="color-btn" style="background-color: yellow;"></button>
+                </div>
+
+                <div>
+                    <button onclick="changeTextColor('rgb(65, 217, 62)')" class="color-btn" style="background-color: rgb(65, 217, 62);"></button>
+                    <button onclick="changeTextColor('rgb(221, 36, 172)')" class="color-btn" style="background-color: rgb(221, 36, 172);"></button>
+                    <button onclick="changeTextColor('rgb(213, 219, 39)')" class="color-btn" style="background-color: rgb(213, 219, 39);"></button>
+                    <button onclick="changeTextColor('rgb(30, 186, 238)')" class="color-btn" style="background-color: rgb(30, 186, 238);"></button>
+                    <button onclick="changeTextColor('rgb(193, 29, 133)')" class="color-btn" style="background-color: rgb(193, 29, 133);"></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="second">
+        <h2>Select Font Style</h2>
+
+
+        <div>
+            <span onclick="changeFont('Georgia')" class="font-btn" style="font-family: Georgia;">Hello</span>
+            <span onclick="changeFont('cursive')" class="font-btn" style="font-family: cursive;">Hello</span>
+            <span onclick="changeFont('Impact')" class="font-btn" style="font-family: Impact;">Hello</span>
+            <span onclick="changeFont('Times New Roman')" class="font-btn" style="font-family: 'Times New Roman', Times, serif;">Hello</span>
+            <span onclick="changeFont('Verdana')" class="font-btn" style="font-family: Verdana;">Hello</span>
+            <span onclick="changeFont('fantasy')" class="font-btn" style="font-family: fantasy;">Hello</span>
+            <span onclick="changeFont('serif')" class="font-btn" style="font-family: serif;">Hello</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html> 
+
